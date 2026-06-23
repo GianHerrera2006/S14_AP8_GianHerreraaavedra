@@ -1,0 +1,13 @@
+.contenido {
+  padding: 30px;
+  text-align: center;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  margin: 15px;
+  font-size: 18px;
+}

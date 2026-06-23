@@ -1,0 +1,22 @@
+.contenido {
+  text-align: center;
+  padding: 30px;
+}
+
+h2 {
+  color: #2196f3;
+}
+
+.card {
+  background: white;
+  margin: 15px auto;
+  padding: 15px;
+  width: 250px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
